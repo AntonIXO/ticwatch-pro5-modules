@@ -1,0 +1,10 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.antonix.vectorwristlock">
+    <uses-sdk android:minSdkVersion="33" android:targetSdkVersion="33" />
+    <application android:label="Vector Wrist Lock">
+        <meta-data android:name="xposedmodule" android:value="true" />
+        <meta-data android:name="xposeddescription"
+            android:value="Suppress wrist-removal locking on TicWatch Pro 5 build 379" />
+        <meta-data android:name="xposedminversion" android:value="93" />
+    </application>
+</manifest>
